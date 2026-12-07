@@ -1,0 +1,4 @@
+/build/
+/.makepkg/
+/*.pkg.tar
+/*.pkg.tar.*
